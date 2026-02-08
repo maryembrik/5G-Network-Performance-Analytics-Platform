@@ -107,7 +107,7 @@ MIT License
 
 ## 👤 Author
 
-suhaskosari - [GitHub](https://github.com/suhaskosari)
+Maryembrik 
 
 ## 🙏 Acknowledgments
 
